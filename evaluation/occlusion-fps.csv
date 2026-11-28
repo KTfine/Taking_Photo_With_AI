@@ -1,0 +1,3 @@
+﻿metric,date,width,height,frames,seconds,fps,source_sha256
+preprocessed_unique_composite_frames_per_second,2026-11-22,640,480,210,7.007491800002754,29.967926612474592,7ec946cae772454fde521087357edbfb01fc8231f56092bde22947fb6016785c
+live_person_analysis_frames_per_second,2026-11-23,1280,720,327,15.0,21.8,9cb80e118a1c5b49bb53ba115c6c1de5def6cfc7576422da9b46b05be1fc61dc

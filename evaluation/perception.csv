@@ -1,0 +1,13 @@
+﻿task,dataset,n,metric,model,score
+activity,Penn Action,60,accuracy,DeepSeek,0.967
+activity,Penn Action,60,accuracy,X-CLIP Large,0.783
+activity,Penn Action,60,accuracy,X-CLIP Base,0.733
+pose,Penn Action,60,PCK@0.20,DeepSeek,0.602
+pose,Penn Action,60,PCK@0.20,YOLO11x,0.69
+pose,Penn Action,60,PCK@0.20,YOLO11l,0.678
+pose,Penn Action,60,PCK@0.20,YOLO11m,0.689
+pose,Penn Action,60,PCK@0.20,YOLO11s,0.667
+pose,Penn Action,60,PCK@0.20,YOLO11n,0.646
+emotion,RAVDESS,56,accuracy,DeepSeek,0.607
+emotion,RAVDESS,56,accuracy,HSEmotion B2,0.554
+emotion,RAVDESS,56,accuracy,HSEmotion B0,0.554

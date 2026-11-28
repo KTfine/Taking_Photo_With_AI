@@ -1,0 +1,314 @@
+{
+  "standing_face": "高冷表情",
+  "hop_sprites": {
+    "left": {
+      "file": "teleport-hop-left.png",
+      "standing_height_px": 1340,
+      "anchor_px": [315, 1442]
+    },
+    "right": {
+      "file": "teleport-hop-right.png",
+      "standing_height_px": 1340,
+      "anchor_px": [709, 1442]
+    }
+  },
+  "sprites": [
+    {
+      "file": "peek-right.png",
+      "tags": {
+        "face": "微笑",
+        "hand": "无动作",
+        "arm": "自然下垂",
+        "torso": "半身歪斜向右",
+        "legs": "站着"
+      },
+      "standing_height_px": 1470,
+      "anchor_px": [466, 1493],
+      "face_box_px": [655, 290, 836, 425]
+    },
+    {
+      "file": "peek-right-grin.png",
+      "tags": {
+        "face": "龇牙笑",
+        "hand": "无动作",
+        "arm": "自然下垂",
+        "torso": "半身歪斜向右",
+        "legs": "站着"
+      },
+      "standing_height_px": 1470,
+      "anchor_px": [466, 1493],
+      "face_box_px": [655, 290, 836, 425]
+    },
+    {
+      "file": "stand-relaxed.png",
+      "tags": {
+        "face": "高冷表情",
+        "hand": "无动作",
+        "arm": "自然下垂",
+        "torso": "正着站",
+        "legs": "站着"
+      },
+      "standing_height_px": 1398,
+      "anchor_px": [490, 1545],
+      "face_box_px": [408, 310, 560, 419]
+    },
+    {
+      "file": "stand-smile.png",
+      "tags": {
+        "face": "微笑",
+        "hand": "无动作",
+        "arm": "自然下垂",
+        "torso": "正着站",
+        "legs": "站着"
+      },
+      "standing_height_px": 1398,
+      "anchor_px": [490, 1545],
+      "face_box_px": [408, 310, 560, 419]
+    },
+    {
+      "file": "stand-grin.png",
+      "tags": {
+        "face": "龇牙笑",
+        "hand": "无动作",
+        "arm": "自然下垂",
+        "torso": "正着站",
+        "legs": "站着"
+      },
+      "standing_height_px": 1398,
+      "anchor_px": [490, 1545],
+      "face_box_px": [408, 310, 560, 419]
+    },
+    {
+      "file": "stand-shy.png",
+      "tags": {
+        "face": "害羞",
+        "hand": "无动作",
+        "arm": "自然下垂",
+        "torso": "正着站",
+        "legs": "站着"
+      },
+      "standing_height_px": 1398,
+      "anchor_px": [490, 1545],
+      "face_box_px": [408, 310, 560, 419]
+    },
+    {
+      "file": "stand-surprised.png",
+      "tags": {
+        "face": "惊讶",
+        "hand": "无动作",
+        "arm": "自然下垂",
+        "torso": "正着站",
+        "legs": "站着"
+      },
+      "standing_height_px": 1398,
+      "anchor_px": [490, 1545],
+      "face_box_px": [408, 310, 560, 419]
+    },
+    {
+      "file": "stand-thinking.png",
+      "tags": {
+        "face": "思考",
+        "hand": "无动作",
+        "arm": "自然下垂",
+        "torso": "正着站",
+        "legs": "站着"
+      },
+      "standing_height_px": 1398,
+      "anchor_px": [490, 1545],
+      "face_box_px": [408, 310, 560, 419]
+    },
+    {
+      "file": "stand-sad.png",
+      "tags": {
+        "face": "难过",
+        "hand": "无动作",
+        "arm": "自然下垂",
+        "torso": "正着站",
+        "legs": "站着"
+      },
+      "standing_height_px": 1398,
+      "anchor_px": [490, 1545],
+      "face_box_px": [408, 310, 560, 419]
+    },
+    {
+      "file": "stand-pout.png",
+      "tags": {
+        "face": "鼓脸小生气",
+        "hand": "无动作",
+        "arm": "自然下垂",
+        "torso": "正着站",
+        "legs": "站着"
+      },
+      "standing_height_px": 1398,
+      "anchor_px": [490, 1545],
+      "face_box_px": [408, 310, 560, 419]
+    },
+    {
+      "file": "kneel.png",
+      "tags": {
+        "face": "高冷表情",
+        "hand": "无动作",
+        "arm": "自然下垂",
+        "torso": "正着站",
+        "legs": "蹲下"
+      },
+      "standing_height_px": 1447,
+      "anchor_px": [380, 1379],
+      "face_box_px": [405, 566, 562, 679]
+    },
+    {
+      "file": "sit-table-edge.png",
+      "tags": {
+        "face": "高冷表情",
+        "hand": "无动作",
+        "arm": "自然下垂",
+        "torso": "正着站",
+        "legs": "坐着"
+      },
+      "standing_height_px": 1425,
+      "anchor_px": [456, 1390],
+      "seat_contact_px": [545, 843],
+      "face_box_px": [461, 266, 621, 373]
+    },
+    {
+      "file": "sit-table-edge-smile.png",
+      "tags": {
+        "face": "微笑",
+        "hand": "无动作",
+        "arm": "自然下垂",
+        "torso": "正着站",
+        "legs": "坐着"
+      },
+      "standing_height_px": 1425,
+      "anchor_px": [456, 1390],
+      "seat_contact_px": [545, 843],
+      "face_box_px": [461, 266, 621, 373]
+    },
+    {
+      "file": "sit-table-edge-grin.png",
+      "tags": {
+        "face": "龇牙笑",
+        "hand": "无动作",
+        "arm": "自然下垂",
+        "torso": "正着站",
+        "legs": "坐着"
+      },
+      "standing_height_px": 1425,
+      "anchor_px": [456, 1390],
+      "seat_contact_px": [545, 843],
+      "face_box_px": [461, 266, 621, 373]
+    },
+    {
+      "file": "sit-table-edge-shy.png",
+      "tags": {
+        "face": "害羞",
+        "hand": "无动作",
+        "arm": "自然下垂",
+        "torso": "正着站",
+        "legs": "坐着"
+      },
+      "standing_height_px": 1425,
+      "anchor_px": [456, 1390],
+      "seat_contact_px": [545, 843],
+      "face_box_px": [461, 266, 621, 373]
+    },
+    {
+      "file": "sit-table-edge-surprised.png",
+      "tags": {
+        "face": "惊讶",
+        "hand": "无动作",
+        "arm": "自然下垂",
+        "torso": "正着站",
+        "legs": "坐着"
+      },
+      "standing_height_px": 1425,
+      "anchor_px": [456, 1390],
+      "seat_contact_px": [545, 843],
+      "face_box_px": [461, 266, 621, 373]
+    },
+    {
+      "file": "sit-table-edge-thinking.png",
+      "tags": {
+        "face": "思考",
+        "hand": "无动作",
+        "arm": "自然下垂",
+        "torso": "正着站",
+        "legs": "坐着"
+      },
+      "standing_height_px": 1425,
+      "anchor_px": [456, 1390],
+      "seat_contact_px": [545, 843],
+      "face_box_px": [461, 266, 621, 373]
+    },
+    {
+      "file": "sit-table-edge-sad.png",
+      "tags": {
+        "face": "难过",
+        "hand": "无动作",
+        "arm": "自然下垂",
+        "torso": "正着站",
+        "legs": "坐着"
+      },
+      "standing_height_px": 1425,
+      "anchor_px": [456, 1390],
+      "seat_contact_px": [545, 843],
+      "face_box_px": [461, 266, 621, 373]
+    },
+    {
+      "file": "sit-table-edge-pout.png",
+      "tags": {
+        "face": "鼓脸小生气",
+        "hand": "无动作",
+        "arm": "自然下垂",
+        "torso": "正着站",
+        "legs": "坐着"
+      },
+      "standing_height_px": 1425,
+      "anchor_px": [456, 1390],
+      "seat_contact_px": [545, 843],
+      "face_box_px": [461, 266, 621, 373]
+    },
+    {
+      "file": "sit-table-edge-peace.png",
+      "tags": {
+        "face": "高冷表情",
+        "hand": "比耶",
+        "arm": "自然下垂",
+        "torso": "正着站",
+        "legs": "坐着"
+      },
+      "standing_height_px": 1425,
+      "anchor_px": [456, 1390],
+      "seat_contact_px": [545, 843],
+      "face_box_px": [461, 266, 621, 373]
+    },
+    {
+      "file": "wall-brace.png",
+      "tags": {
+        "face": "微笑",
+        "hand": "无动作",
+        "arm": "左手扶墙",
+        "torso": "正着站",
+        "legs": "站着"
+      },
+      "standing_height_px": 1453,
+      "anchor_px": [510, 1573],
+      "wall_contact_px": [922, 415],
+      "face_box_px": [462, 286, 631, 412]
+    },
+    {
+      "file": "wall-brace-left.png",
+      "tags": {
+        "face": "微笑",
+        "hand": "无动作",
+        "arm": "右手扶墙",
+        "torso": "正着站",
+        "legs": "站着"
+      },
+      "standing_height_px": 1457,
+      "anchor_px": [441, 1577],
+      "wall_contact_px": [36, 425],
+      "face_box_px": [340, 285, 509, 413]
+    }
+  ]
+}

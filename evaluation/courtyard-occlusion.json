@@ -1,0 +1,17 @@
+{
+  "first_person_s": 0.5160000000614673,
+  "objects_ready_s": 13.702999999979511,
+  "first_person_pixels": 31990,
+  "objects": [
+    "large rock",
+    "tree trunk",
+    "pole",
+    "background rock",
+    "building"
+  ],
+  "overlap_pixels": 5444,
+  "restored_pixels": 5444,
+  "opaque_patch_pixels": 64,
+  "preview_equals_capture": true,
+  "person_followed_motion": true
+}

@@ -1,0 +1,12 @@
+/settings.json
+.env
+.env.*
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+/photos/
+/experiments/runtime/
+/models/*.onnx
+*.inspect.ndjson
+*.log

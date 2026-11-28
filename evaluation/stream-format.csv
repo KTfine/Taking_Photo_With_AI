@@ -1,0 +1,6 @@
+﻿metric,unit,streaming_tags,json_format
+Mean output,tokens,15.9,24.67
+Median output,tokens,11.0,21.0
+Paired-correct mean,tokens,14.67,23.7
+Strict parse,percent,93.3,100.0
+Exact semantics,percent,93.3,93.3

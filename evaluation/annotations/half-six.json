@@ -1,0 +1,416 @@
+[
+  {
+    "id": "fudanped00020",
+    "source": "FudanPed00020.png",
+    "mask_id": 1,
+    "head_foot": [
+      98,
+      380
+    ],
+    "target_x": 427.5,
+    "back_front": [
+      343,
+      407
+    ],
+    "rays": [
+      [
+        [
+          210.5,
+          239.3
+        ],
+        [
+          198.8,
+          252.5
+        ]
+      ],
+      [
+        [
+          366.9,
+          242.9
+        ],
+        [
+          370.8,
+          253.5
+        ]
+      ]
+    ],
+    "reference_cue": "paving joints",
+    "torso": [
+      [
+        411,
+        185
+      ],
+      [
+        444,
+        185
+      ],
+      [
+        444,
+        225
+      ],
+      [
+        411,
+        225
+      ]
+    ],
+    "crop": [
+      310,
+      73,
+      546,
+      250
+    ],
+    "half_only": true,
+    "source_dimensions": [
+      555,
+      417
+    ]
+  },
+  {
+    "id": "fudanped00067",
+    "source": "FudanPed00067.png",
+    "mask_id": 1,
+    "head_foot": [
+      78,
+      374
+    ],
+    "target_x": 123.0,
+    "back_front": [
+      336,
+      405
+    ],
+    "rays": [
+      [
+        [
+          308,
+          345
+        ],
+        [
+          265,
+          365
+        ]
+      ],
+      [
+        [
+          425,
+          346
+        ],
+        [
+          387,
+          370
+        ]
+      ]
+    ],
+    "reference_cue": "paving joints",
+    "torso": [
+      [
+        106,
+        170
+      ],
+      [
+        140,
+        170
+      ],
+      [
+        140,
+        211
+      ],
+      [
+        106,
+        211
+      ]
+    ],
+    "crop": [
+      21,
+      51,
+      225,
+      238
+    ],
+    "half_only": true,
+    "source_dimensions": [
+      453,
+      416
+    ]
+  },
+  {
+    "id": "pennped00091",
+    "source": "PennPed00091.png",
+    "mask_id": 1,
+    "head_foot": [
+      25,
+      320
+    ],
+    "target_x": 281.0,
+    "back_front": [
+      282,
+      322
+    ],
+    "rays": [
+      [
+        [
+          58,
+          31.2
+        ],
+        [
+          109.2,
+          17.5
+        ]
+      ],
+      [
+        [
+          84,
+          154
+        ],
+        [
+          214,
+          150
+        ]
+      ]
+    ],
+    "reference_cue": "cornice and lower horizontal facade course",
+    "torso": [
+      [
+        257,
+        116
+      ],
+      [
+        305,
+        116
+      ],
+      [
+        305,
+        158
+      ],
+      [
+        257,
+        158
+      ]
+    ],
+    "crop": [
+      161,
+      0,
+      372,
+      184
+    ],
+    "half_only": true,
+    "source_dimensions": [
+      372,
+      324
+    ]
+  },
+  {
+    "id": "coco000000295478",
+    "source": "000000295478.jpg",
+    "head_foot": [
+      36,
+      615
+    ],
+    "back_front": [
+      540,
+      633
+    ],
+    "target_x": 258.0,
+    "torso": [
+      [
+        223,
+        215
+      ],
+      [
+        293,
+        215
+      ],
+      [
+        293,
+        297
+      ],
+      [
+        223,
+        297
+      ]
+    ],
+    "rays": [
+      [
+        [
+          309.6,
+          43.1
+        ],
+        [
+          376.0,
+          20.9
+        ]
+      ],
+      [
+        [
+          415.8,
+          230.0
+        ],
+        [
+          467.1,
+          226.8
+        ]
+      ]
+    ],
+    "reference_cue": "Separated horizontal mortar courses on the right brick wall",
+    "dataset": "COCO val2017",
+    "coco_id": 295478,
+    "annotation_id": 204112,
+    "source_url": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000295478.jpg",
+    "source_sha256": "dcf0e6d6e71ad7a861775298d4d8e2a207cffe3082da5c71c59b31c1a36d84d1",
+    "license_id": 1,
+    "original_flickr_image": "http://farm5.staticflickr.com/4122/4902988431_6724aa330e_z.jpg",
+    "crop": [
+      118,
+      0,
+      397,
+      349
+    ],
+    "half_only": true,
+    "source_dimensions": [
+      512,
+      640
+    ]
+  },
+  {
+    "id": "coco000000393226",
+    "source": "000000393226.jpg",
+    "head_foot": [
+      194,
+      337
+    ],
+    "back_front": [
+      318,
+      356
+    ],
+    "target_x": 117.5,
+    "torso": [
+      [
+        108,
+        238
+      ],
+      [
+        127,
+        238
+      ],
+      [
+        127,
+        258
+      ],
+      [
+        108,
+        258
+      ]
+    ],
+    "rays": [
+      [
+        [
+          242.0,
+          133.8
+        ],
+        [
+          388.4,
+          155.2
+        ]
+      ],
+      [
+        [
+          305.6,
+          260.8
+        ],
+        [
+          380.6,
+          258.9
+        ]
+      ]
+    ],
+    "reference_cue": "Roof edge and horizontal trim of the same side of a parked truck",
+    "dataset": "COCO val2017",
+    "coco_id": 393226,
+    "annotation_id": 471260,
+    "source_url": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000393226.jpg",
+    "source_sha256": "7cfb2fecb604d1f7e5429ab118ecda7fe84c296067ce8038a89e7ea8af836a0f",
+    "license_id": 4,
+    "original_flickr_image": "http://farm9.staticflickr.com/8003/7321339838_42fe225709_z.jpg",
+    "crop": [
+      58,
+      181,
+      178,
+      271
+    ],
+    "half_only": true,
+    "source_dimensions": [
+      640,
+      480
+    ]
+  },
+  {
+    "id": "coco000000139077",
+    "source": "000000139077.jpg",
+    "head_foot": [
+      132,
+      345
+    ],
+    "back_front": [
+      317,
+      367
+    ],
+    "target_x": 160.5,
+    "torso": [
+      [
+        144,
+        198
+      ],
+      [
+        177,
+        198
+      ],
+      [
+        177,
+        228
+      ],
+      [
+        144,
+        228
+      ]
+    ],
+    "rays": [
+      [
+        [
+          259.2,
+          128.7
+        ],
+        [
+          377.2,
+          165.8
+        ]
+      ],
+      [
+        [
+          260.3,
+          237.5
+        ],
+        [
+          364.5,
+          295.4
+        ]
+      ]
+    ],
+    "reference_cue": "Top and bottom of television cabinet front",
+    "dataset": "COCO val2017",
+    "coco_id": 139077,
+    "annotation_id": 189022,
+    "source_url": "https://s3.amazonaws.com/images.cocodataset.org/val2017/000000139077.jpg",
+    "source_sha256": "f67d99a53607c04d909ee73d84f1e48f448ee6b8051f8c35e10e8fac33da750f",
+    "license_id": 1,
+    "original_flickr_image": "http://farm3.staticflickr.com/2038/2503885075_f248a9d8cd_z.jpg",
+    "crop": [
+      71,
+      113,
+      250,
+      247
+    ],
+    "half_only": true,
+    "source_dimensions": [
+      500,
+      375
+    ]
+  }
+]
