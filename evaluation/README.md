@@ -84,6 +84,8 @@ CSV 中 `pair` 为跨场景唯一的配对编号，`scene_pair` 为场景内编�
 
 ## 人物理解与流式指令
 
+[组员的完整评测说明](HUMAN_UNDERSTANDING.md)收录动作识别、姿态估计、情绪识别和流式标签与 JSON 的定稿对照表。人物理解评测代码来自 [DDRP674 在 Hum_Project_Advanced 的提交](https://github.com/KTfine/Hum_Project_Advanced/commit/e95394085dc86cdf06f50e77863a048165c5f910)，可从仓库根目录运行 `python -m evaluation --help` 查看命令。
+
 组员汇报图给出了模型与专用基线的对照。DeepSeek 在 Penn Action 的活动识别准确率为 0.967，姿态关键点 PCK@0.20 为 0.602（各 60 个样本），在 RAVDESS 的情绪识别准确率为 0.607（56 个样本）。CSV 转录图中显示的精度，便于与原图核对。[各模型结果](perception.csv) · [汇报原图](figures/perception.png)
 
 在两种格式语义均正确的配对输出中，流式标签平均使用 14.67 个输出 token，JSON 为 23.70 个，汇报图给出的节省比例为 38.1%。严格语法解析通过率分别为 93.3% 和 100%，语义完全正确率均为 93.3%。这些数据衡量输出长度与格式可靠性。[图表数值](stream-format.csv) · [输出长度原图](figures/command-tokens.png) · [格式可靠性原图](figures/command-reliability.png)
